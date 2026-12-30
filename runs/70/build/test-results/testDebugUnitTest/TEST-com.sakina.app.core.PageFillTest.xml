@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sakina.app.core.PageFillTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-30T23:49:27.988Z" hostname="runnervmee2he" time="0.178">
+  <properties/>
+  <testcase name="aTallScreenSpreadsTheLinesAndAWideOneDoesNot" classname="com.sakina.app.core.PageFillTest" time="0.022"/>
+  <testcase name="fillingAddsOnlyWhiteAndZoomingDrawsTheSameRows" classname="com.sakina.app.core.PageFillTest" time="0.075"/>
+  <testcase name="findsTheFrameOnRightAndLeftPagesAndCentresIt" classname="com.sakina.app.core.PageFillTest" time="0.03"/>
+  <testcase name="theCutsRunThroughTheWhiteBetweenLines" classname="com.sakina.app.core.PageFillTest" time="0.036"/>
+  <testcase name="screenRowsAndSourceRowsAgree" classname="com.sakina.app.core.PageFillTest" time="0.009"/>
+  <testcase name="theOpeningPagesAreLeftAsPrinted" classname="com.sakina.app.core.PageFillTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

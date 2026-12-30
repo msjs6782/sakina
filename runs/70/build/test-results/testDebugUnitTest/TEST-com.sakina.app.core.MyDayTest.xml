@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sakina.app.core.MyDayTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-30T23:49:27.976Z" hostname="runnervmee2he" time="0.01">
+  <properties/>
+  <testcase name="tasbihGoal" classname="com.sakina.app.core.MyDayTest" time="0.002"/>
+  <testcase name="nextFollowsTheHour" classname="com.sakina.app.core.MyDayTest" time="0.003"/>
+  <testcase name="choicesKeepTheirOrder" classname="com.sakina.app.core.MyDayTest" time="0.0"/>
+  <testcase name="quranWithAndWithoutAPlan" classname="com.sakina.app.core.MyDayTest" time="0.002"/>
+  <testcase name="ramadanLinesComeAndGo" classname="com.sakina.app.core.MyDayTest" time="0.0"/>
+  <testcase name="reviewsOfTheDayStayCounted" classname="com.sakina.app.core.MyDayTest" time="0.0"/>
+  <testcase name="hundredOnlyWhenAllIsDone" classname="com.sakina.app.core.MyDayTest" time="0.001"/>
+  <testcase name="historyIsKeptAndTrimmed" classname="com.sakina.app.core.MyDayTest" time="0.001"/>
+  <testcase name="pageFollowsWhatIsRecorded" classname="com.sakina.app.core.MyDayTest" time="0.0"/>
+  <testcase name="ownLinesAndTicks" classname="com.sakina.app.core.MyDayTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

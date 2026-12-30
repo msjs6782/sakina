@@ -1,0 +1,6 @@
+total 37648
+drwxr-xr-x  2 runner runner     4096 Dec 30 23:52 .
+drwxr-xr-x 16 runner runner     4096 Dec 30 23:52 ..
+-rw-r--r--  1 runner runner 12718513 Dec 30 23:52 sakina-0.1.70.apk
+-rw-r--r--  1 runner runner 25815268 Dec 30 23:52 sakina-debug.apk
+-rw-r--r--  1 runner runner      153 Dec 30 23:52 signature.txt
