@@ -1,0 +1,129 @@
+--------- beginning of main
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:06.934  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-30 23:55:06.944   841   909 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-30 23:55:06.947   841   909 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-30 23:55:06.948   841   909 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-30 23:55:06.949   841   909 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-30 23:55:06.949   841   909 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-30 23:55:06.981  1415  1415 I NearbySharing: NearbySharingService created [CONTEXT service_id=194 ]
+--------- beginning of system
+12-30 23:55:07.004   523   523 W Looper  : Slow dispatch took 120ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@990445d m=0
+12-30 23:55:07.016   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 1000
+12-30 23:55:07.017   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10168
+12-30 23:55:07.017   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10177
+12-30 23:55:07.017   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10139
+12-30 23:55:07.017   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10192
+12-30 23:55:07.019   523   609 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10138; state: ENABLED
+12-30 23:55:07.019  3144  3249 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10089; state: ENABLED
+12-30 23:55:07.020   523   609 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10138; state: ENABLED
+12-30 23:55:07.021   523  1937 D CompatibilityChangeReporter: Compat change id reported: 143231523; UID 10089; state: DISABLED
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: Usage reporting check failed [CONTEXT service_id=299 ]
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: java.util.concurrent.ExecutionException: java.util.concurrent.TimeoutException
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlrv.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlqm.r(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at aupz.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at aupw.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlqe.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlph.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlqs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlpi.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlpj.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlod.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlob.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlnv.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlnv.l(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlnv.p(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cocr.gr(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cfrq.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at acdl.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at aofa.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at aofb.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cfrr.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cfsg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cfsi.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at cfsr.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at avye.ll(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at avye.dispatchMessage(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at android.os.Looper.loop(Looper.java:294)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: Caused by: java.util.concurrent.TimeoutException
+12-30 23:55:07.025  1415  1415 E GmsCoreLogger: 	... 11 more
+12-30 23:55:07.029  1415  1415 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-30 23:55:07.036   523   609 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10132; state: DISABLED
+12-30 23:55:07.036   523   523 D TransparencyService: Not an update. Skipping...
+12-30 23:55:07.038   523   523 V BackupManagerConstants: getFullBackupIntervalMilliseconds(...) returns 86400000
+12-30 23:55:07.038  1415  1415 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-30 23:55:07.049   523   523 V BackupManagerConstants: getFullBackupRequiredNetworkType(...) returns 2
+12-30 23:55:07.049   523   523 V BackupManagerConstants: getFullBackupRequireCharging(...) returns true
+12-30 23:55:07.053   523   609 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10132; state: DISABLED
+12-30 23:55:07.057   523   523 D CompatibilityChangeReporter: Compat change id reported: 271850009; UID 1000; state: ENABLED
+12-30 23:55:07.057   523   523 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 1000; state: ENABLED
+12-30 23:55:07.057   523   523 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 1000; state: ENABLED
+12-30 23:55:07.058   523   609 D CompatibilityChangeReporter: Compat change id reported: 171306433; UID 10132; state: ENABLED
+12-30 23:55:07.058   523   609 D CompatibilityChangeReporter: Compat change id reported: 226439802; UID 10132; state: DISABLED
+12-30 23:55:07.059  1415  2475 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms [CONTEXT service_id=194 ]
+12-30 23:55:07.062  1103  1145 D LoaderTask: finish icon update
+12-30 23:55:07.076  1103  1145 D QuickstepModelDelegate: Successfully registered for launcher snapshot logging!
+12-30 23:55:07.081   336  3277 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10156 0}
+12-30 23:55:07.083   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10138
+12-30 23:55:07.085   842   866 I PermissionControllerServiceImpl: Updating user sensitive for uid 10132
+12-30 23:55:07.096   336  3279 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-30 23:55:07.096   336  3279 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7676f6bdec10
+12-30 23:55:07.096   336  3279 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-30 23:55:07.096   336  3278 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-30 23:55:07.096   336  3278 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x767866bda810
+12-30 23:55:07.096   336  3278 I resolv  : doQuery: rcode=0, ancount=8, return value=278
+12-30 23:55:07.097  1742  3272 D TrafficStats: tagSocket(123) with statsTag=0x8001, statsUid=-1
+12-30 23:55:07.107  1742  3272 W DynamiteModule: Local module descriptor class for com.google.android.gms.providerinstaller.dynamite not found.
+12-30 23:55:07.116   841  1779 I OpenGLRenderer: Davey! duration=4053ms; Flags=0, FrameTimelineVsyncId=3343, IntendedVsync=47659080225, Vsync=51192413417, InputEventId=0, HandleInputStart=51283493913, AnimationStart=51283494814, PerformTraversalsStart=51283585473, DrawStart=51299417637, FrameDeadline=48742413515, FrameInterval=51197596622, FrameStartTime=16666666, SyncQueued=51299726364, SyncStart=51299976962, IssueDrawCommandsStart=51300077890, SwapBuffers=51677570463, FrameCompleted=51713185668, DequeueBufferDuration=7913558, QueueBufferDuration=229148, GpuCompleted=51709209902, SwapBuffersCompleted=51713185668, DisplayPresentTime=0, CommandSubmissionCompleted=51677570463, 
+12-30 23:55:07.119  1650  1953 I AiAiEcho: Predicting[0]: 
+12-30 23:55:07.119  1650  1953 I AiAiEcho: EchoTargets: 
+12-30 23:55:07.119  1650  1953 I AiAiEcho: Filtered by AiAi flag check: 
+12-30 23:55:07.119  1650  1953 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-30 23:55:07.122  1650  1953 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-30 23:55:07.122  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-30 23:55:07.122  2220  2657 W .android.as.oss: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-30 23:55:07.142  1415  2508 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-30 23:55:07.145   841   909 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-30 23:55:07.169   841   910 D EGL_emulation: app_time_stats: avg=2800.70ms min=2800.70ms max=2800.70ms count=1
+12-30 23:55:07.181   523   628 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-30 23:55:07.185  2220  2657 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 23:55:07.186  1650  2598 I AstreaHttpConnection: Started download from url='https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 23:55:07.186   841  1779 I OpenGLRenderer: Davey! duration=4132ms; Flags=0, FrameTimelineVsyncId=3343, IntendedVsync=47659080225, Vsync=51192413417, InputEventId=0, HandleInputStart=51283493913, AnimationStart=51283494814, PerformTraversalsStart=51283585473, DrawStart=51714394396, FrameDeadline=49042413503, FrameInterval=51197596622, FrameStartTime=16666666, SyncQueued=51714443568, SyncStart=51714960222, IssueDrawCommandsStart=51715009585, SwapBuffers=51789678838, FrameCompleted=51792549789, DequeueBufferDuration=3046, QueueBufferDuration=169917, GpuCompleted=51792549789, SwapBuffersCompleted=51790956884, DisplayPresentTime=0, CommandSubmissionCompleted=51789678838, 
+12-30 23:55:07.188  1650  3245 E kuk     : Non-success http response code 404 for: https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: Service error while downloading from url='https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: qhi: CANCELLED: Client cancelled.
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at qhg.i(Unknown Source:2)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at qur.Q(PG:2)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at qkv.a(PG:3)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at qlo.run(PG:2)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at qqt.run(PG:2)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 23:55:07.191  1650  2598 E AstreaHttpConnection: 	at java.lang.Thread.run(Thread.java:1012)
+--------- beginning of main
+12-30 23:55:07.238   523   561 W system_server: Long monitor contention with owner ActivityManager (551) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=0 in boolean com.android.server.am.ActivityManagerService$LocalService.isProfileOwner(int) for 195ms
+12-30 23:55:07.245  1504  1515 W SQLiteLog: (28) double-quoted string literal: "1798502107241"
+12-30 23:55:07.245  1504  1515 W SQLiteLog: (28) double-quoted string literal: "1"
+12-30 23:55:07.248  2383  3231 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+12-30 23:55:07.252  1755  2697 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-30 23:55:07.267  2220  3283 W HttpGrpcBindableService: Failed to fetch response body for URL 'https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'. Call cancelled by client.
+12-30 23:55:07.236   841   909 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
