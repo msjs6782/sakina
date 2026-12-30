@@ -175,6 +175,8 @@ source "$HERE/r15.sh"
 source "$HERE/r16.sh"
 # shellcheck source=ci/r17.sh
 source "$HERE/r17.sh"
+# shellcheck source=ci/r18.sh
+source "$HERE/r18.sh"
 
 finish_run() {
   adb logcat -d >> "$OUT/logcat_part2.txt"
@@ -261,6 +263,12 @@ fi
 # [ci:r17] runs only round 17 (the widgets in 3D and the new text settings).
 if [ "${ONLY:-}" = "r17" ]; then
   r17
+  adb logcat -d > "$OUT/logcat_part1.txt"; adb logcat -c
+  finish_run
+fi
+# [ci:r18] runs only round 18 (the day's page, its card and widget, and the Ramadan plan).
+if [ "${ONLY:-}" = "r18" ]; then
+  r18
   adb logcat -d > "$OUT/logcat_part1.txt"; adb logcat -c
   finish_run
 fi
@@ -1179,5 +1187,7 @@ fi
 if [ "$SUITE" != "full" ]; then r10; r11; r12; r13; r14; r15; r16; fi
 # ---------- Round 17: the widgets in 3D and the text settings (ci/r17.sh), on Android 14 and 8 ----------
 r17
+# ---------- Round 18: the day's page (ci/r18.sh) ----------
+r18
 
 finish_run

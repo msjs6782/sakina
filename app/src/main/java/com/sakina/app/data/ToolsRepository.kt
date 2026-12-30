@@ -56,6 +56,8 @@ data class ToolsState(
     /** Ramadan days owed, counted from [fastOwedSince] (ISO date). */
     val fastOwed: Int = 0,
     val fastOwedSince: String? = null,
+    /** The day's page: its lines, hand ticks and log (core/today/MyDay). */
+    val myDay: com.sakina.app.core.today.MyDayState = com.sakina.app.core.today.MyDayState(),
 ) {
     companion object {
         /** Days of wird progress kept (today included). */

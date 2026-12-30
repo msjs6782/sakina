@@ -87,6 +87,7 @@ class DayNameWidget : SakinaWidgetProvider(WidgetKind.DAYNAME)
 class KhatmaWidget : SakinaWidgetProvider(WidgetKind.KHATMA)
 class DhikrWidget : SakinaWidgetProvider(WidgetKind.DHIKR)
 class CalendarWidget : SakinaWidgetProvider(WidgetKind.CALENDAR)
+class MyDayWidget : SakinaWidgetProvider(WidgetKind.MYDAY)
 
 /** The non-waking alarm that redraws widgets when their content changes (every minute for remaining times). */
 class WidgetTickReceiver : BroadcastReceiver() {
@@ -155,6 +156,7 @@ object WidgetUpdater {
         WidgetKind.KHATMA to KhatmaWidget::class.java,
         WidgetKind.DHIKR to DhikrWidget::class.java,
         WidgetKind.CALENDAR to CalendarWidget::class.java,
+        WidgetKind.MYDAY to MyDayWidget::class.java,
     )
 
     fun providerClass(kind: WidgetKind): Class<out SakinaWidgetProvider> = providers.getValue(kind)
@@ -219,7 +221,7 @@ object WidgetUpdater {
         val s = app.settings.current()
         val configs = app.widgets.all()
         val now = AppClock.now()
-        val env = WidgetEnv(app, s, now, loadPack(app), app.quranState.state.first())
+        val env = WidgetEnv(app, s, now, loadPack(app), app.quranState.state.first(), app.tools.current(), app.tools.loadLibrary())
         var next: Instant? = null
         val alive = HashSet<Int>()
         var pushed = 0

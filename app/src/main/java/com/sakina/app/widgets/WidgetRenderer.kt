@@ -49,7 +49,8 @@ import java.time.Instant
 import java.time.ZoneId
 
 /** Everything a widget needs to draw itself at one moment. */
-class WidgetEnv(val context: Context, val settings: AppSettings, val now: Instant, val pack: ContentPack?, val quran: com.sakina.app.data.QuranState? = null)
+class WidgetEnv(val context: Context, val settings: AppSettings, val now: Instant, val pack: ContentPack?, val quran: com.sakina.app.data.QuranState? = null,
+    val tools: com.sakina.app.data.ToolsState? = null, val adhkar: com.sakina.app.core.adhkar.AdhkarLibrary? = null)
 
 /**
  * A painting behind a widget: the picture for this size, the veil that keeps its text readable (0–1; white under
@@ -128,7 +129,7 @@ object WidgetRenderer {
         WidgetKind.COUNTDOWN, WidgetKind.ANALOG -> SizeF(150f, 150f)
         WidgetKind.NEXT, WidgetKind.FAJR_MAGHRIB -> SizeF(230f, 140f)
         WidgetKind.DAYNAME -> SizeF(300f, 160f)
-        WidgetKind.KHATMA -> SizeF(230f, 140f)
+        WidgetKind.KHATMA, WidgetKind.MYDAY -> SizeF(230f, 140f)
         WidgetKind.DHIKR -> SizeF(300f, 120f)
         WidgetKind.CALENDAR -> SizeF(300f, 250f)
         else -> SizeF(300f, 150f)
@@ -147,7 +148,7 @@ object WidgetRenderer {
         WidgetKind.CONTENT -> listOf(SizeF(180f, 110f), defaultSize(kind), SizeF(360f, 250f))
         WidgetKind.FAJR_MAGHRIB -> listOf(SizeF(110f, 90f), defaultSize(kind), SizeF(360f, 160f))
         WidgetKind.DAYNAME -> listOf(SizeF(180f, 110f), defaultSize(kind), SizeF(380f, 230f))
-        WidgetKind.KHATMA -> listOf(SizeF(140f, 110f), defaultSize(kind), SizeF(360f, 160f))
+        WidgetKind.KHATMA, WidgetKind.MYDAY -> listOf(SizeF(140f, 110f), defaultSize(kind), SizeF(360f, 160f))
         WidgetKind.DHIKR -> listOf(SizeF(140f, 70f), defaultSize(kind), SizeF(380f, 200f))
         WidgetKind.CALENDAR -> listOf(SizeF(200f, 170f), defaultSize(kind), SizeF(380f, 330f))
     }
@@ -293,6 +294,7 @@ object WidgetRenderer {
                 WidgetKind.FAJR_MAGHRIB -> pick(R.layout.w_fajr_maghrib, R.layout.w_fajr_maghrib_k, R.layout.w_fajr_maghrib_b, R.layout.w_fajr_maghrib_kb)
                 WidgetKind.DAYNAME -> pick(R.layout.w_dayname, R.layout.w_dayname_k, R.layout.w_dayname_b, R.layout.w_dayname_kb)
                 WidgetKind.KHATMA -> pick(R.layout.w_khatma, R.layout.w_khatma_k, R.layout.w_khatma_b, R.layout.w_khatma_kb)
+                WidgetKind.MYDAY -> pick(R.layout.w_myday, R.layout.w_myday_k, R.layout.w_myday_b, R.layout.w_myday_kb)
                 WidgetKind.DHIKR -> pick(R.layout.w_dhikr, R.layout.w_dhikr_k, R.layout.w_dhikr_b, R.layout.w_dhikr_kb)
                 WidgetKind.CALENDAR -> pick(R.layout.w_calendar, R.layout.w_calendar_k, R.layout.w_calendar_b, R.layout.w_calendar_kb)
             }
@@ -324,6 +326,7 @@ object WidgetRenderer {
                     WidgetKind.CONTENT -> content()
                     WidgetKind.FAJR_MAGHRIB -> dawnDusk()
                     WidgetKind.KHATMA -> khatma()
+                    WidgetKind.MYDAY -> myDay()
                     WidgetKind.DHIKR -> dhikr()
                     WidgetKind.CALENDAR -> calendar()
                     else -> prayers()
@@ -415,6 +418,7 @@ object WidgetRenderer {
                     WidgetKind.FAJR_MAGHRIB -> "ramadan"
                     WidgetKind.CONTENT -> "discover"
                     WidgetKind.KHATMA -> "khatma"
+                    WidgetKind.MYDAY -> "myday"
                     WidgetKind.DHIKR -> "adhkar_lib"
                     WidgetKind.CALENDAR -> com.sakina.app.MainActivity.OPEN_CALENDAR
                     else -> "times"
@@ -976,6 +980,39 @@ object WidgetRenderer {
                 opt(R.id.w_remain, line, 11f, regular, drop = 1),
             ), h = boxH - 10f * density, gap = 3f)
             return WidgetMath.nextMidnight(now, zone)
+        }
+
+        /** The day's page: what comes next in large text, the progress bar, and how many lines are done. */
+        fun myDay(): Instant {
+            val (date, part) = com.sakina.app.data.MyDayData.moment(s, now)
+            val v = com.sakina.app.data.MyDayData.view(env.tools ?: com.sakina.app.data.ToolsState(), env.quran, env.adhkar, date, part)
+            // The next prayer time moves the page on, and midnight starts a new one.
+            val change = WidgetMath.nextChange(kind, now, zone, s.activeLocation?.takeIf { it.isUsable }?.let { l -> PrayerSchedule(l.point, l.zoneId!!, s.calcConfig).next(now)?.instant })
+            if (v.lines.isEmpty()) {
+                message(str.myDayEmpty, "myday")
+                return change
+            }
+            val label = str.myDayTitle + " · " + str.digits(if (str.isAr) "${v.percent}٪" else "${v.percent}%")
+            text(R.id.w_label, label); color(R.id.w_label, if (v.complete) gold else colors.accent)
+            val caption = if (v.next == null) "" else str.myDayNext
+            text(R.id.w_name, caption); color(R.id.w_name, colors.muted)
+            val big = v.next?.let { str.nextDeed(it) } ?: if (v.complete) str.myDayDoneShort else str.myDayNothingNow
+            text(R.id.w_big, big); color(R.id.w_big, colors.text)
+            val line = str.myDayCount(fmt.num(v.done), fmt.num(v.lines.size))
+            text(R.id.w_remain, line); color(R.id.w_remain, colors.muted)
+            rv.setProgressBar(R.id.w_progress, 100, v.percent, false)
+            if (Build.VERSION.SDK_INT >= 31) {
+                rv.setColorStateList(R.id.w_progress, "setProgressTintList", ColorStateList.valueOf(if (v.complete) gold else colors.accent))
+                rv.setColorStateList(R.id.w_progress, "setProgressBackgroundTintList", ColorStateList.valueOf((0x40 shl 24) or (colors.muted and 0xFFFFFF)))
+            }
+            key.append("myday").append(v.percent).append('|')
+            solve(listOf(
+                Line(intArrayOf(R.id.w_label), listOf(label), 12f, medium),
+                opt(R.id.w_name, caption, 10.5f, regular, drop = 2),
+                Line(intArrayOf(R.id.w_big), listOf(big), 20f, semibold),
+                opt(R.id.w_remain, line, 11f, regular, drop = 1),
+            ), h = boxH - 10f * density, gap = 3f)
+            return change
         }
 
         /** A short dhikr of the day (or a later one with the next button), stretched to the widget's width. */

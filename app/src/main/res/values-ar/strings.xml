@@ -81,4 +81,10 @@
     <string name="sc_adhkar">الأذكار</string>
     <string name="tile_times">المواقيت</string>
     <string name="tile_qibla">القبلة</string>
+    <string name="w_label_myday">وِردي اليوم</string>
+    <string name="w_desc_myday">ما أنجزته من يومك والخطوة التالية</string>
+    <string name="w_sample_myday">وِردي اليوم · ٦٠٪</string>
+    <string name="w_sample_next">التالي</string>
+    <string name="w_sample_deed">أذكار المساء</string>
+    <string name="w_sample_deeds">أنجزت ٣ من ٥</string>
 </resources>

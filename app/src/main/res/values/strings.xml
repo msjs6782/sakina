@@ -83,4 +83,10 @@
     <string name="sc_adhkar">Adhkar</string>
     <string name="tile_times">Prayer times</string>
     <string name="tile_qibla">Qibla</string>
+    <string name="w_label_myday">My day</string>
+    <string name="w_desc_myday">How much of your day is done, and what comes next</string>
+    <string name="w_sample_myday">My day · 60%</string>
+    <string name="w_sample_next">Next</string>
+    <string name="w_sample_deed">Evening adhkar</string>
+    <string name="w_sample_deeds">3 of 5 done</string>
 </resources>

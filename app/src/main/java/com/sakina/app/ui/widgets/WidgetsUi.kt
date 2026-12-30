@@ -188,7 +188,8 @@ fun RemoteViewPreview(views: RemoteViews?, wDp: Float, hDp: Float, tag: String, 
 /** Renders a widget for an in-app preview (no tap actions). */
 fun previewViews(app: SakinaApp, s: AppSettings, kind: WidgetKind, cfg: WidgetConfig, size: SizeF): RemoteViews? = try {
     WidgetRenderer.render(
-        WidgetEnv(app, s, AppClock.now(), WidgetUpdater.loadPack(app), kotlinx.coroutines.runBlocking { app.quranState.state.first() }),
+        WidgetEnv(app, s, AppClock.now(), WidgetUpdater.loadPack(app), kotlinx.coroutines.runBlocking { app.quranState.state.first() },
+            kotlinx.coroutines.runBlocking { app.tools.current() }, kotlinx.coroutines.runBlocking { app.tools.loadLibrary() }),
         kind, cfg, 0, listOf(size), preview = true,
     ).views
 } catch (e: Exception) {

@@ -15,6 +15,8 @@ data class HifzItem(
     val dueEpochDay: Long,
     val level: Int = 0,
     val reviews: Int = 0,
+    /** The day of the last review (0 for none), so the day's page can count today's reviews. */
+    val reviewedEpochDay: Long = 0,
 ) {
     val id: String get() = "$sura:$from-$to"
 }
@@ -43,7 +45,7 @@ object Hifz {
     fun review(item: HifzItem, remembered: Boolean, today: Long): HifzItem {
         val level = if (remembered) (item.level + 1).coerceAtMost(MAX_LEVEL) else (item.level - 1).coerceAtLeast(0)
         val days = if (remembered) INTERVALS[level] else 1
-        return item.copy(level = level, dueEpochDay = today + days, reviews = item.reviews + 1)
+        return item.copy(level = level, dueEpochDay = today + days, reviews = item.reviews + 1, reviewedEpochDay = today)
     }
 
     /** Passages due today or overdue, the most overdue first. */

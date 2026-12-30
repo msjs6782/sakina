@@ -21,7 +21,7 @@ enum class ThemeMode { SYSTEM, LIGHT, DARK, SUN }
 enum class HomeLayout { BALANCED, FOCUS, DASHBOARD }
 
 /** Home cards. Only cards whose content exists in this version are shown in the editor. */
-enum class HomeCard { VERSE, DATE, SUN, FRIDAY, QUICK }
+enum class HomeCard { VERSE, DATE, SUN, FRIDAY, QUICK, MYDAY }
 
 enum class LocationSource { CITY, MANUAL, GPS }
 
@@ -132,11 +132,16 @@ data class AppSettings(
             val missing = HomeCard.entries.filter { c -> known.none { it.card == c } }.map { CardPref(it) }
             // Quick access goes first when it is new to a saved order.
             val (quick, rest) = missing.partition { it.card == HomeCard.QUICK }
-            return quick + known + rest
+            // The day's page comes right after quick access when it is new.
+            val (myDay, others) = rest.partition { it.card == HomeCard.MYDAY }
+            val base = quick + known + others
+            if (myDay.isEmpty()) return base
+            val at = base.indexOfFirst { it.card == HomeCard.QUICK } + 1
+            return base.take(at) + myDay + base.drop(at)
         }
 
     companion object {
-        val DEFAULT_CARDS = listOf(CardPref(HomeCard.QUICK), CardPref(HomeCard.FRIDAY), CardPref(HomeCard.VERSE), CardPref(HomeCard.SUN), CardPref(HomeCard.DATE))
+        val DEFAULT_CARDS = listOf(CardPref(HomeCard.QUICK), CardPref(HomeCard.MYDAY), CardPref(HomeCard.FRIDAY), CardPref(HomeCard.VERSE), CardPref(HomeCard.SUN), CardPref(HomeCard.DATE))
         const val MAX_LOCATIONS = 20
     }
 }

@@ -32,13 +32,15 @@ enum class WidgetKind(val id: String) {
     /** A short dhikr in heavy Kufi, stretched with kashida across the widget (never the divine name). */
     DHIKR("dhikr"),
     /** The Hijri month as a grid: today raised, Fridays, the white days and occasions marked, the next occasion. */
-    CALENDAR("calendar");
+    CALENDAR("calendar"),
+    /** The day's page: how much of it is done and what comes next. */
+    MYDAY("myday");
 
     /** Types that show a remaining time; it is a snapshot refreshed about once a minute and shown with its time. */
     val showsRemaining: Boolean get() = this in setOf(NEXT, COUNTDOWN, DAY, GLASS, DIGITAL, FAJR_MAGHRIB, DAYNAME)
 
     /** Types whose content depends on prayer times (and so on a place). */
-    val needsPlace: Boolean get() = this != CONTENT && this != KHATMA && this != DHIKR && this != CALENDAR
+    val needsPlace: Boolean get() = this != CONTENT && this != KHATMA && this != DHIKR && this != CALENDAR && this != MYDAY
 
     /** Types that can show the time since the last prayer filling up towards the next (a gold line along the edge). */
     val hasProgress: Boolean get() = this in setOf(NEXT, COUNTDOWN, DAY, GLASS, MINI, STRIP, DIGITAL, ANALOG, DAYNAME)

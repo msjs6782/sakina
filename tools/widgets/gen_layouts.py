@@ -452,6 +452,20 @@ LAYOUTS["w_khatma"] = frame(content(text("w_label", "W.Text.Medium", "w_sample_k
             android:max="100"
             android:progress="34"
             android:progressDrawable="@drawable/w_progress" />''' + text("w_remain", "W.Text.Small", "w_sample_on_track")))
+# 15. The day's page: what comes next, a progress bar, and how many lines are done.
+LAYOUTS["w_myday"] = frame(content(text("w_label", "W.Text.Medium", "w_sample_myday") + text("w_name", "W.Text.Small", "w_sample_next")
+    + text("w_big", "W.Text.Title", "w_sample_deed") + '''
+
+        <ProgressBar
+            android:id="@+id/w_progress"
+            style="@android:style/Widget.Material.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:max="100"
+            android:progress="60"
+            android:progressDrawable="@drawable/w_progress" />''' + text("w_remain", "W.Text.Small", "w_sample_deeds")))
 # 13. A short dhikr stretched across the widget, with the next button.
 LAYOUTS["w_dhikr"] = frame(content('''
         <LinearLayout

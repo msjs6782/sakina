@@ -197,6 +197,31 @@ object Demo {
             val taps = f.getOrElse(2) { "" }.split(',').mapNotNull { kv -> kv.split('=').takeIf { it.size == 2 }?.let { it[0] to it[1].toInt() } }.toMap()
             runBlocking { app.tools.update { it.copy(progress = it.progress + (key to taps)) } }
         }
+        // A day under way at the pinned clock: "sample" (some done, a week behind it), "full" (all done), "empty".
+        e.getString("demo_my_day")?.let { mode ->
+            val zone = runBlocking { app.settings.current() }.activeLocation?.zoneId ?: java.time.ZoneId.systemDefault()
+            val d = AppClock.now().atZone(zone).toLocalDate()
+            val lib = runBlocking { app.tools.loadLibrary() }
+            fun all(p: String) = com.sakina.app.core.adhkar.Wird.key(d.toString(), p, "main") to lib.itemsOf(lib.practice(p)!!).associate { it.id to it.totalTaps }
+            val full = mode == "full"
+            runBlocking {
+                quranState.update { it.copy(khatma = com.sakina.app.core.quran.Khatma.create(d.minusDays(3), 30).copy(progressPage = if (full) 80 else 70), hifz = emptyList()) }
+                app.tools.update { t ->
+                    var m = com.sakina.app.core.today.MyDayState()
+                    if (mode == "empty") m = m.copy(on = emptyList())
+                    else {
+                        m = com.sakina.app.core.today.MyDay.addOwn(m, "زيارة الوالدين")
+                        if (full) m = com.sakina.app.core.today.MyDay.toggle(m, d, "own1")
+                        listOf(100, 62, 100, 85, 40, 100).forEachIndexed { i, p -> m = com.sakina.app.core.today.MyDay.record(m, d.minusDays(6L - i), p) }
+                    }
+                    t.copy(
+                        myDay = m, fastOwed = 3, fastOwedSince = d.minusDays(60).toString(),
+                        prayed = mapOf(d.toString() to if (full) 0b11111 else 0b00011),
+                        progress = if (full) mapOf(all("morning"), all("evening")) else mapOf(all("morning")),
+                    )
+                }
+            }
+        }
         e.getString("demo_qibla_map")?.let { m -> runBlocking { app.tools.update { it.copy(qibla = it.qibla.copy(mapMode = com.sakina.app.data.QiblaMapMode.valueOf(m.uppercase()))) } } }
         com.sakina.app.data.CompassEngine.forcedSource = when (e.getString("demo_compass")) {
             "rv" -> com.sakina.app.core.qibla.CompassSource.ROTATION_VECTOR
@@ -337,6 +362,7 @@ object Demo {
         "month" -> Route.HijriCalendar()
         "calendar_tools" -> Route.CalendarTools
         "ramadan" -> Route.Ramadan
+        "my_day" -> Route.MyDay
         "night" -> Route.Night
         "friday" -> Route.Friday
         "widgets" -> Route.Widgets

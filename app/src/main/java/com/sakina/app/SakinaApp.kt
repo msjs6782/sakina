@@ -16,6 +16,9 @@ import com.sakina.app.ui.Strings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
@@ -74,6 +77,22 @@ class SakinaApp : Application() {
             quranState.state.map { it.khatma }.distinctUntilChanged().collect {
                 com.sakina.app.widgets.WidgetUpdater.request(this@SakinaApp, "quran")
             }
+        }
+        // The day's page keeps a small log (how much of each day was done), and its widget follows what is recorded.
+        appScope.launch {
+            combine(tools.state, quranState.state, settings.settings) { t, q, s -> Triple(t, q, s) }
+                .distinctUntilChanged()
+                .collectLatest { (t, q, s) ->
+                    // Counting taps come fast: wait for a pause.
+                    delay(900)
+                    val now = com.sakina.app.data.AppClock.now()
+                    val (date, part) = com.sakina.app.data.MyDayData.moment(s, now)
+                    val v = com.sakina.app.data.MyDayData.view(t, q, tools.loadLibrary(), date, part)
+                    if (com.sakina.app.core.today.MyDay.record(t.myDay, date, v.percent) !== t.myDay) {
+                        tools.update { it.copy(myDay = com.sakina.app.core.today.MyDay.record(it.myDay, date, v.percent)) }
+                    }
+                    com.sakina.app.widgets.WidgetUpdater.request(this@SakinaApp, "myday")
+                }
         }
         // Widgets, icon shortcuts and tiles follow the settings (place, method, language, style...); widgets only
         // redraw when what they show changes.

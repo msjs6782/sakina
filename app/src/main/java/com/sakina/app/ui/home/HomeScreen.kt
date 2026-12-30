@@ -569,6 +569,7 @@ private fun Cards(m: HomeModel, s: AppSettings) {
             HomeCard.SUN -> SunCard(m)
             HomeCard.VERSE -> VerseCard(m.today)
             HomeCard.QUICK -> QuickCard()
+            HomeCard.MYDAY -> com.sakina.app.ui.today.MyDayHomeCard(s, m.now)
             HomeCard.FRIDAY -> {
                 val vm = LocalMainVm.current
                 val eve = remember(m.location, s.calcConfig, m.now.epochSecond / 60) {

@@ -73,6 +73,8 @@ sealed interface Route {
     data class OccasionEdit(val id: String = "", val epochDay: Long = Long.MIN_VALUE) : Route
     data object CalendarTools : Route
     data object Ramadan : Route
+    /** The day's page: what is on today and what is done. */
+    data object MyDay : Route
     data object Night : Route
     data object Friday : Route
     /** Home-screen widgets, icon shortcuts and Quick Settings tiles. */

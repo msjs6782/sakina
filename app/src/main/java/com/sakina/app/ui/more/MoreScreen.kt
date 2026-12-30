@@ -57,6 +57,7 @@ fun MoreScreen(vm: MainViewModel, s: AppSettings, contentPadding: PaddingValues)
     ) {
         Text(str.tabMore, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 8.dp, bottom = 2.dp))
         GroupTitle(str.groupWorship)
+        WideTool(Tool(SakinaIcons.Star, str.myDayTitle, str.myDayBody, "tool_my_day") { vm.push(Route.MyDay) })
         Tiles(listOf(
             Tool(SakinaIcons.Sparkle, str.toolsAdhkar, str.toolsAdhkarShort, "tool_adhkar") { vm.push(Route.Adhkar()) },
             Tool(SakinaIcons.Beads, str.toolsTasbih, str.toolsTasbihShort, "tool_tasbih") { vm.push(Route.Tasbih) },

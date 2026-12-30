@@ -153,7 +153,7 @@ fun RamadanScreen(vm: MainViewModel, s: AppSettings) {
                 modifier = Modifier.testTag("ramadan_suhoor"))
             NavRow(SakinaIcons.Sliders, str.cityAndOffsets, s.activeLocation?.name(s.language), onClick = { vm.push(Route.Calc) },
                 modifier = Modifier.testTag("ramadan_calc"))
-            NoteText(str.goalsLater, Modifier.padding(horizontal = 12.dp))
+            NavRow(SakinaIcons.Star, str.myDayTitle, str.ramadanMyDay, onClick = { vm.push(Route.MyDay) }, modifier = Modifier.testTag("ramadan_my_day"))
         }
         Imsakiya(month, today, zone)
         LastTen(month, now, zone)

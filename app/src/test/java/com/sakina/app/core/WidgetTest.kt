@@ -83,7 +83,7 @@ class WidgetTest {
         assertEquals(WidgetMath.nextMidnight(now, riyadh), WidgetMath.nextChange(WidgetKind.CONTENT, now, riyadh, null))
         assertTrue(WidgetKind.entries.count { it.showsRemaining } == 7)
         assertEquals(WidgetKind.FAJR_MAGHRIB, WidgetKind.of("fajr_maghrib"))
-        assertEquals(14, WidgetKind.entries.map { it.id }.toSet().size)
+        assertEquals(15, WidgetKind.entries.map { it.id }.toSet().size)
         assertFalse(WidgetKind.CALENDAR.needsPlace)
         assertEquals(WidgetMath.nextMidnight(now, riyadh), WidgetMath.nextChange(WidgetKind.CALENDAR, now, riyadh, null))
     }
