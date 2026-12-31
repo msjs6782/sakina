@@ -1,0 +1,120 @@
+12-30 23:55:20.021  3806  3957 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:55:20.644  3806  3957 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:55:20.976  3806  3961 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:55:21.246  3806  3964 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:55:21.361  3806  3806 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:55:21.467  3806  3960 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:55:21.518  3806  3967 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:55:21.933  3806  3960 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:55:22.092  3806  3961 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:55:24.202  3806  3958 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:55:48.480  3806  3969 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:55:50.294  3806  3961 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:04.095  5313  5374 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:56:04.633  5313  5313 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:56:04.700  5313  5374 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:04.849  5313  5372 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:56:04.886  5313  5381 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:56:05.120  5313  5371 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:06.080  5313  5371 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:06.797  5313  5374 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:16.913  5313  5381 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:17.815  5313  5373 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:23.601  5313  5383 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:24.429  5313  5383 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:27.952  6123  6145 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:56:28.102  6123  6142 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:56:28.175  6123  6149 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:28.204  6123  6142 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:56:28.231  6123  6152 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:28.274  6123  6123 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:56:28.305  6123  6149 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:30.255  6123  6149 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:45.154  6123  6142 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:56:47.638  6338  6381 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:56:47.837  6338  6373 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:47.846  6338  6377 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:56:47.857  6338  6374 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:56:47.887  6338  6384 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:47.892  6338  6338 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:56:47.914  6338  6378 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:56:49.803  6338  6378 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:01.469  6476  6495 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:01.579  6476  6505 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:01.597  6476  6505 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:01.618  6476  6498 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:01.685  6476  6493 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:01.701  6476  6506 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:01.702  6476  6476 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:02.747  6476  6504 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:11.331  6544  6603 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:11.722  6544  6544 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:11.774  6544  6577 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:11.882  6544  6602 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:11.912  6544  6602 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:11.914  6544  6596 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:13.919  6544  6586 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:21.355  6705  6745 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:21.553  6705  6738 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:21.560  6705  6745 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:21.593  6705  6745 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:21.606  6705  6738 I SakinaShortcuts: published 4 shortcuts (EN), pinned adhkar=0
+12-30 23:57:21.642  6705  6740 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:21.684  6705  6705 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:21.691  6705  6736 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:21.695  6705  6747 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:21.857  6705  6741 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:23.554  6705  6746 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:31.492  6789  6831 I SakinaShortcuts: published 4 shortcuts (EN), pinned adhkar=0
+12-30 23:57:31.632  6789  6821 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:31.640  6789  6821 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:31.642  6789  6831 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:31.659  6789  6789 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:31.686  6789  6831 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:31.721  6789  6822 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:31.759  6789  6829 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:31.781  6789  6820 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:31.805  6789  6819 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:33.574  6789  6819 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:42.109  6893  6918 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:42.302  6893  6920 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:42.304  6893  6927 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:42.327  6893  6893 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:42.344  6893  6927 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:42.400  6893  6919 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:42.446  6893  6917 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:42.479  6893  6928 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:44.256  6893  6919 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:56.215  7006  7025 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:57:56.368  7006  7029 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:56.378  7006  7032 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:57:56.390  7006  7032 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:57:56.438  7006  7024 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:56.446  7006  7006 I SakinaDemo: applied tab=null routes=[MyDay] view=null
+12-30 23:57:56.473  7006  7025 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:57:57.434  7006  7025 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:57:58.369  7006  7030 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:58:09.359  7093  7111 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:58:09.496  7093  7111 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:58:09.513  7093  7119 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:09.534  7093  7123 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:58:09.543  7093  7093 I SakinaDemo: applied tab=null routes=[] view=null
+12-30 23:58:09.568  7093  7121 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:09.604  7093  7121 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:11.542  7093  7118 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-30 23:58:38.902  7310  7335 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-30 23:58:39.049  7310  7336 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:39.071  7310  7310 I SakinaDemo: applied tab=null routes=[Widgets] view=null
+12-30 23:58:39.085  7310  7335 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-30 23:58:39.132  7310  7335 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-30 23:58:39.172  7310  7335 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:39.199  7310  7335 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-30 23:58:40.936  7310  7334 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
+12-31 00:01:46.522  8497  8525 I SakinaShortcuts: published 4 shortcuts (AR), pinned adhkar=0
+12-31 00:01:46.876  8497  8522 I SakinaAlerts: Run REFRESH (settings) handled=0
+12-31 00:01:46.957  8497  8526 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-31 00:01:47.022  8497  8515 I SakinaWidgets: update (settings) widgets=0 pushed=0 next=null
+12-31 00:01:47.074  8497  8517 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-31 00:01:47.097  8497  8522 I SakinaWidgets: update (quran) widgets=0 pushed=0 next=null
+12-31 00:01:47.105  8497  8497 I SakinaDemo: applied tab=null routes=[Widgets] view=null
+12-31 00:01:48.956  8497  8516 I SakinaWidgets: update (myday) widgets=0 pushed=0 next=null
