@@ -1,0 +1,12 @@
+CHECK day_page: PASS opens with what comes next
+CHECK day_ramadan_prep: PASS the Ramadan card shows 39 days ahead
+CHECK day_ramadan_khatma: PASS planned for the month
+CHECK day_mark_prayer: PASS Asr marked in the prayer log
+CHECK day_tick: PASS own line ticked
+CHECK day_log: PASS the day's percent is noted
+CHECK day_choices: PASS Witr added
+CHECK day_full: PASS complete
+CHECK day_in_ramadan: PASS fast and taraweeh on the page
+CHECK day_home_card: PASS on Home
+CHECK day_home_opens: PASS opens the page
+CHECK widget_myday: PASS drawn
